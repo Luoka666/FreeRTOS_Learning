@@ -18,6 +18,7 @@
 "p1_firsttask\stm32f1xx_hal_flash.o"
 "p1_firsttask\stm32f1xx_hal_flash_ex.o"
 "p1_firsttask\stm32f1xx_hal_exti.o"
+"p1_firsttask\stm32f1xx_hal_uart.o"
 "p1_firsttask\system_stm32f1xx.o"
 "p1_firsttask\croutine.o"
 "p1_firsttask\event_groups.o"

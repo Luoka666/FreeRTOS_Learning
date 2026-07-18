@@ -27,6 +27,7 @@ p1_firsttask\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.
 p1_firsttask\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
 p1_firsttask\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
 p1_firsttask\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
+p1_firsttask\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
 p1_firsttask\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
 p1_firsttask\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
 p1_firsttask\main.o: ../Core/Inc/FreeRTOSConfig.h
