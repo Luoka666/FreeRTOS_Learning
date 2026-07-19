@@ -278,7 +278,7 @@ void StartLED1Task(void *argument)
   /* Infinite loop */
   for(;;)
   {
-	HAL_GPIO_TogglePin(LED_RED_GPIO_Port,LED_RED_Pin);
+	HAL_GPIO_TogglePin(LED_RED_GPIO_Port,LED_RED_Pin);//反转
     osDelay(500);
   }
   /* USER CODE END 5 */
