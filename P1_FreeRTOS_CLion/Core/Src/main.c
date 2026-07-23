@@ -46,14 +46,14 @@ osThreadId_t LED_REDTaskHandle;
 const osThreadAttr_t LED_REDTask_attributes = {
   .name = "LED_REDTask",
   .stack_size = 128 * 4,
-  .priority = (osPriority_t) osPriorityNormal,
+  .priority = (osPriority_t) osPriorityNormal1,
 };
 /* Definitions for LED_GREENTask */
 osThreadId_t LED_GREENTaskHandle;
 const osThreadAttr_t LED_GREENTask_attributes = {
   .name = "LED_GREENTask",
   .stack_size = 128 * 4,
-  .priority = (osPriority_t) osPriorityLow,
+  .priority = (osPriority_t) osPriorityNormal2,
 };
 /* USER CODE BEGIN PV */
 
@@ -242,7 +242,7 @@ void StartLED_REDTask(void *argument)
   for(;;)
   {
     HAL_GPIO_TogglePin(LED_RED_GPIO_Port, LED_RED_Pin);
-    osDelay(500);
+    osDelay(200);
   }
   /* USER CODE END 5 */
 }
@@ -260,7 +260,7 @@ void StartLED_GREENTask(void *argument)
   /* Infinite loop */
   for(;;)
   {
-    HAL_GPIO_TogglePin(LED_GREEN_GPIO_Port, LED_GREEN_Pin);
+    HAL_GPIO_TogglePin(LED_GREEN_GPIO_Port, LED_GREEN_Pin);//高优先级抢占
     osDelay(500);
   }
   /* USER CODE END StartLED_GREENTask */
