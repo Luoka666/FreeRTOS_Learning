@@ -35,7 +35,7 @@ void vLED2_Task(void* pvParameters) {
 }
 
 
-int main(void) {
+int main(void) { 
     LED_Init();  // 初始化 LED 硬件（GPIO）
 
     // 创建两个 LED 任务
@@ -48,4 +48,5 @@ int main(void) {
 
     // 调度器启动失败才会执行到这里，防止程序跑飞...
     while (1);
+	
 }
